@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sf-domain",
+  "description": "Domain knowledge for our Salesforce project: business rules, objects and valid exceptions.",
+  "version": "0.1.0",
+  "keywords": ["salesforce", "domain-knowledge"]
+}

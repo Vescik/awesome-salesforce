@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "for r in \"${COPILOT_PLUGIN_ROOT}\" \"${PLUGIN_ROOT}\"; do if [ -n \"$r\" ] && [ -f \"$r/scripts/guard-org.mjs\" ] && command -v node >/dev/null 2>&1; then node \"$r/scripts/guard-org.mjs\"; exit $?; fi; done; echo 'sf-guardrails: script or node not found, guard is INACTIVE' >&2; exit 0",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sf-guardrails",
+  "description": "Hook that blocks Salesforce CLI write commands against production orgs.",
+  "version": "0.1.0",
+  "keywords": ["salesforce", "hooks", "safety"]
+}

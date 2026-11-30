@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sf-research",
+  "description": "Read-only research into Salesforce records and their financial dependencies.",
+  "version": "0.2.0",
+  "keywords": ["salesforce", "soql", "research", "finance"]
+}

@@ -1,0 +1,5 @@
+# Uzupełnij zespoły i usuń komentarze, aby włączyć wymagane review.
+# *                                   OWNER/ZESPOL
+# /plugins/*/com.github.copilot/hooks/ OWNER/ZESPOL-LEADOW
+# /plugins/*/scripts/                 OWNER/ZESPOL-LEADOW
+# Przed każdą nazwą zespołu dodaj znak "at".

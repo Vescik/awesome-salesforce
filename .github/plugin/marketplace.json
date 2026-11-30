@@ -1,0 +1,35 @@
+{
+  "name": "awesome-salesforce",
+  "owner": {
+    "name": "Salesforce Team"
+  },
+  "metadata": {
+    "description": "Shared Copilot plugins for our Salesforce project"
+  },
+  "plugins": [
+    {
+      "name": "sf-apex",
+      "description": "Apex code review and test class authoring.",
+      "version": "0.1.0",
+      "source": "./plugins/sf-apex"
+    },
+    {
+      "name": "sf-guardrails",
+      "description": "Hook that blocks Salesforce CLI write commands against production orgs.",
+      "version": "0.1.0",
+      "source": "./plugins/sf-guardrails"
+    },
+    {
+      "name": "sf-lwc",
+      "description": "Building and testing Lightning Web Components.",
+      "version": "0.1.0",
+      "source": "./plugins/sf-lwc"
+    },
+    {
+      "name": "sf-research",
+      "description": "Read-only research into Salesforce records and their financial dependencies.",
+      "version": "0.2.0",
+      "source": "./plugins/sf-research"
+    }
+  ]
+}
