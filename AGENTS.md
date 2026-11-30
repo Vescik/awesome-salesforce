@@ -1,6 +1,8 @@
 # Repository guide for coding agents
 
-This repo is a private GitHub Copilot plugin marketplace for a Salesforce team. It is not an SFDX project.
+This repo is a **public** GitHub Copilot plugin marketplace for a Salesforce team. It is not an SFDX project.
+Never add confidential information, including internal business rules and org details. Deleted files stay in the
+git history.
 
 - Plugins use Agent Plugins 1.0. Skills live in `plugins/<plugin>/skills/`, and Copilot agents and hooks in
   `plugins/<plugin>/com.github.copilot/`. Do not add component path fields to `plugin.json`.

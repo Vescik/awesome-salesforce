@@ -1,7 +1,10 @@
 # awesome-salesforce
 
 Wspólne zasoby zespołu dla GitHub Copilot w projekcie Salesforce: skills, agenci, hooki i instrukcje.
-Repo działa jak prywatny **marketplace pluginów Copilota**.
+Repo działa jak **marketplace pluginów Copilota**.
+
+> **To repo jest publiczne.** Nie dodawaj tu poufnych informacji, w tym wewnętrznych zasad biznesowych
+> i szczegółów orga. Usunięty plik nadal zostaje w historii gita.
 
 Lista wszystkich zasobów: [docs/CATALOG.md](docs/CATALOG.md) (generowana automatycznie).
 
@@ -44,7 +47,7 @@ Plugin `sf-domain` powstanie z pierwszą domeną, zgodnie z
 
 ## Instalacja
 
-Potrzebujesz dostępu do odczytu tego repo i zalogowania do GitHuba.
+Repo jest publiczne, więc nie trzeba nadawać do niego dostępu.
 
 ### Copilot CLI
 
